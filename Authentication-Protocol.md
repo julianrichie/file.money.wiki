@@ -13,4 +13,4 @@ Basically authentication protocol works by sending a GET request to your host se
 
 you may set the authenticated_url to be valid for certain amount of time before being expired according to your own likings, but you may take file size and your user average internet speed into account before doing so.
 
-This action will be executed every time user download your file either on the first time or any other time when user request it.The system will check for ownership from the blockchain before forwarding user request. More info on monetization can be found here
+This action will be executed every time user download your file either on the first time or any other time when user request it.The system will check for ownership from the blockchain before forwarding user request. More info on monetization can be found [here](https://github.com/julianrichie/file.money/wiki/Monetization)
