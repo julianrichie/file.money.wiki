@@ -4,7 +4,7 @@
 Basically authentication protocol works by sending a GET request to your host server where your server will process it and return an authenticated URL in json format. The URL it self is set when the first time you mint your file ("Download URL") and cannot be changed after it being submitted and confirmed by the network. The process itself will be executed on the cloud before being sent to client window session.
 
 ### The request
-`curl -XGET -H 'x-filemoney-token: YOUR_AUTHENTICATION_TOKEN' -H 'x-wallet-address: USER_WALLET_ADDRESS' -H 'accept: application/json' -H 'x-wallet-session: WALLET_SESSION_ID' 'https://YOUR_DOWNLOAD_URL'`
+`curl -XGET -H 'x-filemoney-token: YOUR_AUTHENTICATION_TOKEN' -H 'x-wallet-address: USER_WALLET_ADDRESS' -H 'accept: application/json'  'https://YOUR_DOWNLOAD_URL'`
 
 ### Expected return
 `{
