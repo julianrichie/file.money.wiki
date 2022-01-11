@@ -1,4 +1,4 @@
-# How to mint your file
+## How to mint your file
 
 Requirements:
 * Metamask / WalletConnect compatible client
