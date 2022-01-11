@@ -14,3 +14,15 @@ Basically authentication protocol works by sending a GET request to your host se
 you may set the authenticated_url to be valid for certain amount of time before being expired according to your own likings, but you may take file size and your user average internet speed into account before doing so.
 
 This action will be executed every time user download your file either on the first time or any other time when user request it.The system will check for ownership from the blockchain before forwarding user request. More info on monetization can be found [here](https://github.com/julianrichie/file.money/wiki/Monetization)
+
+## Browser download behaviour
+If you wish for your file to be downloaded directly than browser trying to open a new tab and render your file everytime user download, you must set the Content-Disposition in http header response to "attachment".
+
+> HTTP 1.1 200 ok; Content-Type: image/png; Content-Disposition: attachment;
+
+if you are using cloud service provider eg: Google Cloud Storage you can edit your file metadata from console with the following example
+
+<img src="https://storage.googleapis.com/fileismoney_metadata/_generic/gcs-edit-metadata-menu.png" width=320/>
+<br />
+<img src="https://storage.googleapis.com/fileismoney_metadata/_generic/gcs-edit-metadata.png" width=320/>
+
