@@ -1,7 +1,7 @@
 # **Welcome to the file.money wiki!**
 
 ## What is file.money?
-file.money is a platform for selling your files using the blockchain technology especially the **WEB3** for a decentralized #DeFI & #DAO. The smart contract itself deployed on [Polygon Network](https://polygon.network).
+file.money is a platform for selling your files using the blockchain technology especially the **WEB3** for a decentralized #DeFI/#DAO. The smart contract itself deployed on [Polygon Network](https://polygon.network).
 
 ## ERC1155
 The smart contract is based on [ERC1155](https://eips.ethereum.org/EIPS/eip-1155#safe-transfer-rules)/NFT for proof of ownership. Although the minted token is transferable, the $MATIC token will be forwarded/settled to first minter / creator each time a buy / clone process is executed and i don't provide any mechanism to alter this current contract state, so it will be there permanently.
