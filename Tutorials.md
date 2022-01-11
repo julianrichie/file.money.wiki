@@ -5,7 +5,7 @@ Requirements:
 * +/- $2 equiv to $MATIC for minting and gas fees
 * URL for cover image (must be publicly accessible)
 * URL of the file of course
-* Authentication token (optional if you are using authentication protocol)
+* Authentication token (optional if you are using [authentication protocol](https://github.com/julianrichie/file.money/wiki/Authentication-Protocol))
 * Telegram id
 
 <img src="https://storage.googleapis.com/fileismoney_metadata/_generic/Screen%20Shot%202022-01-11%20at%2008.53.46.png" alt="minting process" width="400"/>
