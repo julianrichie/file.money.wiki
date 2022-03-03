@@ -4,7 +4,7 @@ Requirements:
 * Metamask / WalletConnect compatible client
 * +/- $2 equiv to $MATIC for minting and gas fees
 * URL for cover image (must be publicly accessible)
-* URL of the file of course
+* URL of the hosted file ([hosting your file](https://github.com/julianrichie/file.money/wiki/Hosting-your-file))
 * Authentication token (optional if you are using [authentication protocol](https://github.com/julianrichie/file.money/wiki/Authentication-Protocol))
 * Telegram id
 
