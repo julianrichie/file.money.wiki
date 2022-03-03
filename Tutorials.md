@@ -10,7 +10,7 @@ Requirements:
 
 <img src="https://storage.googleapis.com/fileismoney_metadata/_generic/Screen%20Shot%202022-01-11%20at%2008.53.46.png" alt="minting process" width="400"/>
 
-if you have any license and agreement regarding your file you may type it in the description and or include it in your file. HTML tags is supported.
+if you have any license and agreement regarding your file you may type it in the description and or include it in your file. Safe HTML tags is supported a,href,ul,li,etc. Unsafe html tags will be removed.
 
 The Telegram id is required for your users to communicate with you regarding your minted file. Due to the nature of blockchain unless a wallet is verified people could not identify the owner, so providing a support chat will help to convince people about your minted file.
 
